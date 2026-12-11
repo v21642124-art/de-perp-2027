@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ElWorld — Курсы и калькулятор</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- Шапка -->
+  <header class="header">
+    <div class="header-inner">
+      <a href="index.html" class="logo">ElWorld</a>
+      <div class="header-right">
+        <nav class="nav">
+          <a href="index.html">Главная</a>
+          <a href="course.html" class="active">Курсы</a>
+        </nav>
+        <a href="signup.html" class="btn-red">Запись</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- ЭКРАН 2: Калькулятор стоимости -->
+  <section id="courses" class="new-calculator-section">
+    <div class="container">
+      <div class="calculator-box">
+        <div class="calc-header">
+          <div class="calc-header-left">
+            <span class="calc-badge">Живой пример</span>
+            <h1 class="calc-title">Калькулятор стоимости курса</h1>
+          </div>
+          <span class="calc-subtitle">мгновенный пересчёт при любом изменении</span>
+        </div>
+
+        <div class="calc-body">
+          <div class="calc-controls">
+            <div class="calc-control-group">
+              <span class="calc-label">Продолжительность занятия</span>
+              <div class="duration-tabs" id="durationTabs">
+                <button type="button" class="duration-btn" data-price="1100">45 мин</button>
+                <button type="button" class="duration-btn active" data-price="1400">60 мин</button>
+                <button type="button" class="duration-btn" data-price="1900">90 мин</button>
+              </div>
+            </div>
+
+            <div class="calc-control-group">
+              <span class="calc-label">Количество занятий</span>
+              <div class="lessons-stepper-row">
+                <div class="stepper-controls">
+                  <button type="button" class="stepper-btn" id="decreaseLessons" aria-label="Уменьшить">−</button>
+                  <span class="lessons-count-value" id="lessonsCountText">8</span>
+                  <button type="button" class="stepper-btn" id="increaseLessons" aria-label="Увеличить">+</button>
+                </div>
+                <input type="range" id="lessonsSlider" class="lessons-slider" min="1" max="32" value="8" />
+              </div>
+            </div>
+
+            <div class="calc-control-group">
+              <span class="calc-label">Тариф</span>
+              <div class="tariffs-stack" id="tariffsStack">
+                <div class="tariff-option" data-mult="1" data-tariff="Выгодный">
+                  <span class="tariff-radio-dot"></span>
+                  <div>
+                    <div class="tariff-option-head">
+                      <h4>Выгодный</h4>
+                      <span class="tariff-mult">×1.0</span>
+                    </div>
+                    <p>Дешевле, но без отмен и переносов</p>
+                  </div>
+                </div>
+
+                <div class="tariff-option active" data-mult="1.35" data-tariff="Комфортный">
+                  <span class="tariff-radio-dot"></span>
+                  <div>
+                    <div class="tariff-option-head">
+                      <h4>Комфортный</h4>
+                      <span class="tariff-mult">×1.35</span>
+                    </div>
+                    <p>Дороже, но можно отменять уроки</p>
+                  </div>
+                </div>
+
+                <div class="tariff-option" data-mult="1.8" data-tariff="Усиленный">
+                  <span class="tariff-radio-dot"></span>
+                  <div>
+                    <div class="tariff-option-head">
+                      <h4>Усиленный</h4>
+                      <span class="tariff-mult">×1.8</span>
+                    </div>
+                    <p>Избранные преподаватели и сопровождение методиста</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="calc-result-card">
+            <div class="result-caption">Примерная стоимость</div>
+            <div class="result-total" id="totalPrice">15 120 ₽</div>
+            <div class="result-per-lesson" id="perLessonPrice">1 890 ₽ за занятие</div>
+            <div class="result-formula" id="formulaDisplay">1400 × 8 × 1.35</div>
+            <a href="signup.html" class="btn-red" id="calcEnrollBtn">Запись</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+<script src="js/slider.js"></script>
+  <script src="js/calc.js"></script>
+  <script src="js/signup.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

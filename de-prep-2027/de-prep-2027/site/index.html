@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ElWorld — Главная</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- Шапка -->
+  <header class="header">
+    <div class="header-inner">
+      <a href="index.html" class="logo">ElWorld</a>
+      <div class="header-right">
+        <nav class="nav">
+          <a href="index.html" class="active">Главная</a>
+          <a href="course.html">Курсы</a>
+        </nav>
+        <a href="signup.html" class="btn-red">Запись</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- ЭКРАН 1: Главная -->
+  <section id="home" class="hero">
+    <div class="container">
+      <h1 class="hero-title">
+        Говорите с миром
+        <strong>на его языке</strong>
+      </h1>
+      <p class="hero-subtitle">
+        Индивидуальные и групповые <strong>программы с носителями языка. Достигайте ваших целей в кратчайшие сроки.</strong>
+      </p>
+      <a href="signup.html" class="btn-black-pill">Записаться на бесплатный урок</a>
+    </div>
+  </section>
+
+  <section class="features-section">
+    <div class="container">
+      <h2 class="section-heading">Почему выбирают нас</h2>
+      <div class="features-grid">
+        <article class="feature-card">
+          <div class="feature-badge">1</div>
+          <h3>Гибкий график</h3>
+          <p>Занимайтесь в любое удобное время. Легкий перенос и отмена занятий без потери оплаты.</p>
+        </article>
+
+        <article class="feature-card">
+          <div class="feature-badge">2</div>
+          <h3>Носители языка</h3>
+          <p>Преподаватели с международными сертификатами CELTA/TEFL и многолетним опытом.</p>
+        </article>
+
+        <article class="feature-card">
+          <div class="feature-badge">3</div>
+          <h3>Интерактивная платформа</h3>
+          <p>Все материалы, домашние задания и тренажер слов в одном личном кабинете.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Изначальный блок (скрыт) -->
+  <section id="legacy-courses" class="courses-section legacy-hidden-block" aria-hidden="true">
+    <div class="container">
+      <p class="courses-caption">Выберите подходящую программу и рассчитайте стоимость обучения.</p>
+
+      <div class="courses-grid" id="coursesGrid">
+        <article class="course-card selected" data-course="Разговорный английский" data-rate="800">
+          <div>
+            <h3>Разговорный английский</h3>
+            <div class="course-price">от 800 ₽ / урок</div>
+            <p class="course-desc">
+              Снятие языкового барьера, активная практика речи и пополнение словарного запаса.
+            </p>
+          </div>
+          <a href="signup.html" class="btn-card-mini">Записаться</a>
+        </article>
+
+        <article class="course-card" data-course="Деловой английский" data-rate="1200">
+          <div>
+            <h3>Деловой английский</h3>
+            <div class="course-price">от 1 200 ₽ / урок</div>
+            <p class="course-desc">
+              Ведение переговоров, бизнес-переписка, подготовка презентаций и интервью.
+            </p>
+          </div>
+          <a href="signup.html" class="btn-card-mini">Записаться</a>
+        </article>
+
+        <article class="course-card" data-course="Подготовка к IELTS / TOEFL" data-rate="1400">
+          <div>
+            <h3>Подготовка к IELTS / TOEFL</h3>
+            <div class="course-price">от 1 400 ₽ / урок</div>
+            <p class="course-desc">
+              Стратегии сдачи международных экзаменов, разбор типовых заданий и пробные тесты.
+            </p>
+          </div>
+          <a href="signup.html" class="btn-card-mini">Записаться</a>
+        </article>
+      </div>
+    </div>
+  </section>
+  <script src="js/slider.js"></script>
+  <script src="js/calc.js"></script>
+  <script src="js/signup.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
